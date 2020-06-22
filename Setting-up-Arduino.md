@@ -5,8 +5,8 @@ Download the Arduino IDE (google "Arduino software").
 
 ## Libraries
 
-Open up Arduino. Up at the top, next to edit, click on "sketch," hover over "include library," click on "manage libraries."
+Open up Arduino. Up at the top, next to edit, click on "sketch," hover over "include library," click on "manage libraries." You can search in the upper right hand corner.
 
-These are the libraries you need:
-  * TBD1
-  * TBD2
+These are the libraries you need to install:
+  * Adafruit Neopixel
+  * 

@@ -1,3 +1,5 @@
+## Getting Started
+
 Download the Arduino IDE (google "Arduino software").
 *For Windows, download the one that says "Windows installer."
 

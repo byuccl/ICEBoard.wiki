@@ -1,6 +1,7 @@
 ## Getting Started
 
 Download the Arduino IDE (google "Arduino software").
+
 *For Windows, download the one that says "Windows installer."
 
 *Note: In the Arduino IDE, the check mark in the top left corner is the verify button and is like the compile button in other IDEs.

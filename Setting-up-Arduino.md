@@ -13,6 +13,8 @@ Open the Arduino IDE. Up at the top, next to "edit", click on "sketch," hover ov
 These are the libraries you need to install:
   * Adafruit Neopixel
 
+*Note: You can also see which libraries you need by clicking the verify button and checking the message at the bottom if it fails. 
+
 ## Programming The Board
 
 Once you have everything downloaded and set up, plug in your Arduino board.
